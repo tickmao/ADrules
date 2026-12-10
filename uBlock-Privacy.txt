@@ -1,5 +1,5 @@
 ! Title: uBlock filters – Privacy
-! Last modified: Wed, 09 Dec 2026 03:59:26 +0000
+! Last modified: Thu, 10 Dec 2026 05:28:00 +0000
 ! Expires: 7 days
 ! Description: |
 !   Some of these filters make use of the `important` filter option,`
@@ -3259,10 +3259,12 @@ vaughn.live##+js(no-fetch-if, method:POST body:zaraz)
 ||vaughn.live/vsz/
 
 ! https://github.com/uBlockOrigin/uAssets/issues/33072#issuecomment-4937969164
-x.com##+js(prevent-xhr, /api/1.1/flow/viewer.json)
-x.com##+js(prevent-xhr, /api/1.1/flow/timeline.json)
+x.com##+js(no-xhr-if, /api/1.1/flow/viewer.json)
+x.com##+js(no-xhr-if, method:/POST/i body:log url:timeline.json)
+x.com##+js(no-fetch-if, method:/POST/i body:log url:timeline.json)
 x.com##+js(proxy-apply-config, {"skipToString":true})
-x.com##+js(prevent-xhr, /api/1.1/graphql/viewer_context.json)
+x.com##+js(no-xhr-if, viewer_context.json)
+||x.com/i/api/1.1/graphql/viewer_context.json$ping
 
 ! https://github.com/uBlockOrigin/uAssets/issues/12635#issuecomment-4982050273
 telegraph.co.uk##.onward-journey
@@ -3420,7 +3422,7 @@ tiktok.com##+js(set-local-storage-item, /__tea_cache_events_.*/, $remove$)
 /prod/pni/fp.min.js?
 
 ! https://github.com/uBlockOrigin/uAssets/issues/34843
-fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|0X|0x/)
+fcportables.com,filecatchers.com##+js(rmnt, script, /\\x|0X|0x/)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/35405
 ||suikora.com/api/views
