@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 6a9+onvz2eoQuhsg6WDHjg
-! Diff-Path: ../patches/14/14-s-1797693002-3600.patch
+! Checksum: T44MIHcZPsFqyFBZi2TK8g
+! Diff-Path: ../patches/14/14-s-1797718195-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.47
-! TimeUpdated: 2026-12-19T15:07:37+00:00
+! Version: 2.2.90.49
+! TimeUpdated: 2026-12-19T22:07:39+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -25561,7 +25561,7 @@ cssreference.io###hello
 cx30-forum.de,telefon-treff.de##.adsbox.ads.adsbygoogle:style(display: block !important;)
 cx30-forum.de,telefon-treff.de##+js(set-constant, cwAdblockDisabled1, true)
 cx30-forum.de,telefon-treff.de##+js(set-constant, cwAdblockDisabled2, true)
-itscybertech.com,cxem.net###antiAdBlock
+cxem.net###antiAdBlock
 cyberpedia.su###divtext > p[style="color:red;"]
 cyberpedia.su##+js(set-constant, adsbygoogle.loaded, true)
 dallasobserver.com##+js(set-constant, VMG.Components.Adblock, false)
@@ -64427,9 +64427,6 @@ cinemakottaga.*###wpsafe-link:style(display: block !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/100856
 techymedies.com###timer:style(display: none !important;)
 techymedies.com###getlink:style(display: block !important;)
-! https://github.com/AdguardTeam/AdguardFilters/issues/99417
-yokugames.com###countdown:style(display: none !important;)
-yokugames.com###downloadbtn:style(display: block !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/97768
 tomshardware.com##.xenforo-comment-widget:style(height: auto !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/98000
@@ -64509,9 +64506,6 @@ software-on.com##a.btn-success:style(display: block!important;)
 software-on.com##div[style^="display:inline-block"] > .loading:style(display: none!important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/53974
 business-mortgage.info###Proceed:style(display: inline!important;)
-! https://github.com/AdguardTeam/AdguardFilters/issues/53501
-imgtorrnt.in###clkk:style(display: block!important;)
-imgtorrnt.in###clkk3:style(display: none!important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/52771
 subsvip.com###botaoLink:style(display: block!important;)
 subsvip.com###botaoBloqueio:style(display: none!important;)
@@ -65176,9 +65170,6 @@ healthy4pepole.com##+js(adjust-setInterval, counter, *, 0.02)
 xmod.in##+js(adjust-setInterval, updatePercentage, 100, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/122674
 blisseyhusband.in##+js(adjust-setInterval, downloadButton, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/206724
-! https://github.com/AdguardTeam/AdguardFilters/issues/122461
-anime-sanka.com##+js(adjust-setInterval, decodeURIComponent(link), , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/122250
 modyolo.com##+js(adjust-setTimeout, #download-loading, *, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/122187
@@ -65250,8 +65241,6 @@ joongang.co.kr##+js(abort-on-property-write, history.pushState)
 pahe.win##+js(adjust-setInterval, count, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/163948
 premads.com##+js(adjust-setInterval, myCounter, *, 0.001)
-! https://github.com/AdguardTeam/AdguardFilters/issues/111705
-technoashwath.com##+js(adjust-setTimeout, /waiting|\.classList\.remove|gotoo/, *, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/110891
 uploadflix.org##+js(adjust-setTimeout, seconds, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/110402
@@ -65293,7 +65282,6 @@ samfirms.com##+js(adjust-setInterval, downloadLinkButton, *, 0.02)
 bingotingo.com##+js(adjust-setInterval, downloadButton, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/104500
 filessrc.com,srcimdb.com##+js(adjust-setInterval, counter--, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/104336
 ! https://github.com/AdguardTeam/AdguardFilters/issues/201808
 ! https://github.com/AdguardTeam/AdguardFilters/issues/195780
 ! https://github.com/AdguardTeam/AdguardFilters/issues/105185
@@ -65328,7 +65316,6 @@ player.vgtrk.com##+js(set-constant, Object.prototype.IS_CHECK_REGISTRATION, fals
 courseforfree.com##+js(adjust-setInterval, wpsafe-, *, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/99695
 tutorial.siberuang.com##+js(adjust-setInterval, wpsafe-, *, 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/99417
 ! https://github.com/AdguardTeam/AdguardFilters/issues/99090
 segurosdevida.site##+js(adjust-setInterval, wpsafe-, *, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/98373
@@ -65385,17 +65372,12 @@ lostfilm.life,lostfilm.download,lostfilmtv5.site,lostfilm.pro,lostfilm.uno,lostf
 ! https://github.com/AdguardTeam/AdguardFilters/issues/93040
 majidzhacker.com##+js(adjust-setInterval, gotolink, , 0.02)
 majidzhacker.com##+js(adjust-setInterval, btngetlink, 30, 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/114803
-! https://github.com/AdguardTeam/AdguardFilters/issues/92381
-itscybertech.com##+js(adjust-setInterval, btn, , 0.02)
-itscybertech.com##+js(adjust-setTimeout, btn, 3000, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92167
 forexrw7.com,fx-22.com,linkjust.com##+js(adjust-setInterval, sec--, , 0.001)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92141
 shtms.co,gitizle.vip,ay.live##+js(adjust-setInterval, timer, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/90818
 oiipdf.com##+js(adjust-setInterval, timeinterval, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/90772
 ! https://github.com/AdguardTeam/AdguardFilters/issues/90816
 upstore.net##+js(adjust-setInterval, countDown, 1150, 0.5)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/90039
@@ -65458,7 +65440,6 @@ oeko-planet.com##+js(remove-class, async-hide, html)
 android-apk.org##+js(adjust-setInterval, time, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/78189
 sbkaise.in##+js(adjust-setInterval, updatePercentage, 100, 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/77852
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77715
 download.modsofapk.com##+js(adjust-setInterval, counter--, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/77713
@@ -65486,8 +65467,6 @@ pinsystem.co.uk##+js(adjust-setTimeout, count--, 1000, 0.02)
 fcportables.com##+js(set-constant, gsecs, 0)
 ! https://github.com/AdguardTeam/AdguardFilters/pull/74794
 zeefiles.download##+js(adjust-setTimeout, tick, 1000, 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/103486
-! https://github.com/AdguardTeam/AdguardFilters/issues/74765
 ! https://github.com/AdguardTeam/AdguardFilters/issues/74715
 otomi-games.com##+js(adjust-setInterval, wpsafe-, 2000, 0.02)
 otomi-games.com##+js(adjust-setInterval, wpsafe-generate, 1000, 0.02)
@@ -65516,9 +65495,6 @@ render-state.to##+js(adjust-setTimeout, params.redirect, 5000, 0.02)
 eco-area.com##+js(adjust-setInterval, .stop(), , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/70455
 7misr4day.com##+js(adjust-setInterval, sec--, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/70363
-safelink.rezkozpatch.xyz##+js(adjust-setInterval, Link will appear, 510, 0.02)
-safelink.rezkozpatch.xyz##+js(adjust-setInterval, Link will appear, 1010, 0.02)
 ! fcc.lc - skip timers
 ! https://github.com/AdguardTeam/AdguardFilters/issues/59717
 welib.org,anonymous-links.com##+js(set-constant, waitSeconds, 0)
@@ -65557,8 +65533,6 @@ desiupload.co##+js(adjust-setTimeout, downloadbtn, , 0.02)
 bdupload.asia##+js(adjust-setTimeout, downloadbtn, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/65821
 indishare.org##+js(adjust-setTimeout, downloadbtn, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/65682
-leechall.com##+js(adjust-setInterval, dllink, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/65564
 w4files.ws##+js(adjust-setTimeout, link_button, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/65487
@@ -65603,8 +65577,6 @@ me.fo##+js(addEventListener-defuser, scroll, /function\([a-z]?\){return"undefine
 linkjust1.com##+js(adjust-setInterval, #mdtimer, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/60734
 linksaya.com##+js(adjust-setInterval, downloadButton, 2400, 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/60612
-iklandb.com##+js(adjust-setInterval, sec--, , 0.02)
 ! rambler.ru - autoplay
 media.eagleplatform.com##+js(abort-on-property-read, Object.prototype.autoplay_position)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/60515
@@ -65724,7 +65696,6 @@ file4go.com,file4go.net##+js(set-constant, time, 0)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/123405
 ! https://github.com/AdguardTeam/AdguardFilters/issues/110006
 ! https://github.com/AdguardTeam/AdguardFilters/issues/34644
-! https://github.com/AdguardTeam/AdguardFilters/issues/35141
 ! https://github.com/AdguardTeam/AdguardFilters/issues/34918
 win10.vn##+js(set-constant, fiveSecs, 0)
 ! link-to.net - skip timer
@@ -65927,7 +65898,7 @@ vtuber-world.jp,footballchannel.jp,toono.in,filmzone.com,digitalsynopsis.com,eas
 kazanabilirsin.com,timesofindia.indiatimes.com,fakazaduo.com,sports-g.com,chungnamilbo.co.kr,jejusori.net,incheonilbo.com,ggilbo.com,newsnjoy.or.kr,mediaus.co.kr,lec.co.kr,spotvnews.co.kr,ibric.org,footballist.co.kr,hankooki.com,gametoc.hankyung.com,digitaltoday.co.kr,globale.co.kr,veritas-a.com,shinailbo.co.kr,ksilbo.co.kr,health.chosun.com,gukjenews.com,seoulfn.com,labortoday.co.kr,aitimes.kr,salgoonews.com,postshare.co.kr,rbc.ru,epnc.co.kr,wolyo.co.kr,hinfomax.co.kr,outdoornews.co.kr,anekdoty.ru,championat.com,bloombergquint.com,kinogo-720.club,kinogoonline.club,kino-kingdom.com,hd-kinogo.co##+js(abort-on-property-read, getSelection)
 skidrowreloaded.com,allaboutshaving.kr,allturkserials.com,victorytale.com,osomatsusan.hatenablog.com,iembra2or.com,wizardsubs.com,audio-sound-premium.com,sysnettechsolutions.com,mustafabukulmez.com,ifdreamscametrue.com##+js(abort-on-property-read, disableSelection)
 animesaturn.cx,toomics.in,toomics.com,kocaelikuyumculardernegi.com,genesispano.com,ghibli.jpn.org,a2zapk.dev,j-lyric.net,comic.naver.com,thewordcracker.com,hankooki.com,dbr.donga.com,uwayapply.com,gukjenews.com,edujin.co.kr,venturesquare.net,spooncast.net,rdsong.com,slist.kr,3dpchip.com,dragonball-tube.com,onepiece-tube.com,baho.com.tr,siyasetcafe.com,webtv.dothome.co.kr,outdoornews.co.kr,novel.naver.com,eskisehirekspres.net##+js(remove-attr, oncontextmenu|onselectstart|ondragstart, body)
-catchsecu.com,vernamagazine.com,releasewitch.com,programasvirtualespc.net,legionscans.com,a2zapk.dev,flinsetyadi.com,theaircurrent.com,fully-fundedscholarships.com,now.rememberapp.co.kr,codedosa.com,gradium.co.kr,semesters.in##+js(set-constant, disableEnterKey, noopFunc)
+catchsecu.com,vernamagazine.com,releasewitch.com,legionscans.com,a2zapk.dev,flinsetyadi.com,theaircurrent.com,fully-fundedscholarships.com,now.rememberapp.co.kr,codedosa.com,gradium.co.kr,semesters.in##+js(set-constant, disableEnterKey, noopFunc)
 reycade.com,pabrikarang.com,genuineactivator.com,now.rememberapp.co.kr,techieway.blogspot.com,chronologia.pl##+js(abort-current-script, document.onselectstart)
 kpopjjang.com,hinfomax.co.kr,britg.kr,sexpox.com,47news.jp,learn-from-homey.blogspot.com,belajarbro.id##+js(abort-current-script, $, contextmenu)
 dora-guide.com,codedosa.com,gradium.co.kr,semesters.in##+js(set-constant, disable_copy, noopFunc)
