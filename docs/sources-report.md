@@ -1,6 +1,6 @@
 # 源健康与发现报告
 
-- 生成时间：2026-12-14 18:17 UTC
+- 生成时间：2026-12-21 09:57 UTC
 - 正式源：18 个，其中健康 16 个
 - 候选池：20 个（仅观察，不参与订阅）
 
@@ -10,24 +10,24 @@
 
 | 源 | 类别 | 区域 | 等级 | 评分 | 状态 | 最近更新 | 体积 | 端点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AdGuard Base Filter | ads | global | S | 4.80 | ok | 刚刚 | 4.26MB | 1 |
+| AdGuard Base Filter | ads | global | S | 4.80 | ok | 刚刚 | 4.27MB | 1 |
 | AdGuard Chinese Filter | ads | cn | S | 4.80 | ok | 刚刚 | 0.69MB | 1 |
-| uBlock filters – Privacy | privacy | global | S | 4.80 | ok | 刚刚 | 0.18MB | 3 |
 | AdGuard Annoyances Filter | annoyance | global | S | 4.80 | ok | 刚刚 | 4.06MB | 1 |
-| EasyList Cookie List | cookie | global | S | 4.80 | ok | 2 天前 | 0.87MB | 1 |
-| AdGuard Mobile Ads Filter | mobile | global | S | 4.80 | ok | 刚刚 | 0.51MB | 1 |
+| EasyList Cookie List | cookie | global | S | 4.80 | ok | 刚刚 | 0.87MB | 1 |
+| AdGuard Mobile Ads Filter | mobile | global | S | 4.80 | ok | 刚刚 | 0.52MB | 1 |
 | EasyList China | ads | cn | S | 4.70 | ok | 刚刚 | 0.48MB | 1 |
-| uBlock filters – Badware risks | security | global | S | 4.70 | ok | 刚刚 | 0.26MB | 3 |
-| anti-AD | ads | cn | S | 4.45 | ok | 刚刚 | 2.00MB | 1 |
-| EasyList | ads | global | A | 4.10 | ok | 刚刚 | 2.04MB | 1 |
+| uBlock filters – Privacy | privacy | global | S | 4.70 | ok | 刚刚 | 0.18MB | 3 |
+| uBlock filters – Badware risks | security | global | S | 4.60 | ok | 刚刚 | 0.26MB | 3 |
+| anti-AD | ads | cn | A | 4.15 | ok | 2 天前 | 2.04MB | 1 |
+| EasyList | ads | global | A | 4.10 | ok | 刚刚 | 2.10MB | 1 |
 | EasyPrivacy | privacy | global | A | 4.10 | ok | 刚刚 | 1.46MB | 1 |
-| yoyo.org Ad Server List | ads | global | A | 4.00 | ok | 刚刚 | 0.07MB | 1 |
 | HalfLife | comprehensive | cn | A | 3.93 | ok | 刚刚 | 0.56MB | 2 |
-| AWAvenue 秋风广告规则 | ads | cn | A | 3.77 | ok | 13 天前 | 0.02MB | 2 |
-| AdRules | ads | cn | A | 3.60 | ok | 刚刚 | 5.10MB | 2 |
-| CJX's Annoyance List | annoyance | cn | A | 3.42 | ok | 8 天前 | 0.05MB | 2 |
-| NoCoin Filter List | security | global | C | 2.42 | stale | 93 天前 | 0.02MB | 2 |
-| 乘风广告过滤规则 | ads | cn | C | 2.28 | stale | 269 天前 | 0.03MB | 2 |
+| yoyo.org Ad Server List | ads | global | A | 3.85 | ok | 3 天前 | 0.07MB | 1 |
+| AdRules | ads | cn | A | 3.60 | ok | 刚刚 | 5.17MB | 2 |
+| AWAvenue 秋风广告规则 | ads | cn | A | 3.48 | ok | 19 天前 | 0.02MB | 2 |
+| CJX's Annoyance List | annoyance | cn | B | 3.12 | ok | 14 天前 | 0.05MB | 2 |
+| NoCoin Filter List | security | global | C | 2.42 | stale | 100 天前 | 0.02MB | 2 |
+| 乘风广告过滤规则 | ads | cn | C | 2.28 | stale | 276 天前 | 0.03MB | 2 |
 
 ## 维度覆盖
 
@@ -43,33 +43,33 @@
 
 ## 需要关注
 
-- **乘风广告过滤规则** 已 269 天前 未更新（阈值 30 天），先确认上游是否仍在维护
-- **NoCoin Filter List** 已 93 天前 未更新（阈值 30 天），先确认上游是否仍在维护
+- **乘风广告过滤规则** 已 276 天前 未更新（阈值 30 天），先确认上游是否仍在维护
+- **NoCoin Filter List** 已 100 天前 未更新（阈值 30 天），先确认上游是否仍在维护
 
 ## 候选池
 
 | 源 | 状态 | 等级 | 评分 | 最近更新 | 体积 | 说明 |
 | --- | --- | --- | --- | --- | --- | --- |
-| AdGuard DNS Filter | ok | S | 4.85 | 刚刚 | 5.00MB | 官方 DNS 层规则，覆盖 App 内广告；4.5MB，与 ads 类重叠较多，暂列候选 |
-| uBlock filters | ok | S | 4.70 | 刚刚 | 0.43MB | uBO 自有规则，与 EasyList 高度重叠；AdGuard 用户价值更大，暂列候选 |
-| uBlock filters – Quick fixes | ok | S | 4.70 | 刚刚 | 0.09MB | 带过期时间的临时补丁，规则会自然失效，不适合做长期订阅，否决 |
+| AdGuard DNS Filter | ok | S | 4.80 | 刚刚 | 5.06MB | 官方 DNS 层规则，覆盖 App 内广告；4.5MB，与 ads 类重叠较多，暂列候选 |
 | AdGuard Tracking Protection Filter | ok | S | 4.70 | 刚刚 | 18.17MB | 实测 13MB / 38 万条规则，与 EasyPrivacy 目的重合但体积代价过高，否决 |
-| AdGuard Social Media Filter | ok | S | 4.70 | 刚刚 | 0.91MB | 社交按钮屏蔽，需求窄且与 AdGuard Annoyances 部分重合，否决 |
-| HaGeZi's Pro DNS Blocklist | ok | S | 4.60 | 刚刚 | 5.23MB | 社区口碑极好（28k stars），体积 4.5MB；适合 AdGuard Home 用户 |
-| HaGeZi's Threat Intelligence Feeds | ok | S | 4.40 | 刚刚 | 16.62MB | 唯一实测体积 36MB，远超本库对单个订阅的体积预算，否决 |
+| AdGuard Social Media Filter | ok | S | 4.70 | 刚刚 | 0.92MB | 社交按钮屏蔽，需求窄且与 AdGuard Annoyances 部分重合，否决 |
+| uBlock filters | ok | S | 4.60 | 刚刚 | 0.43MB | uBO 自有规则，与 EasyList 高度重叠；AdGuard 用户价值更大，暂列候选 |
+| uBlock filters – Quick fixes | ok | S | 4.60 | 刚刚 | 0.10MB | 带过期时间的临时补丁，规则会自然失效，不适合做长期订阅，否决 |
+| HaGeZi's Pro DNS Blocklist | ok | S | 4.40 | 刚刚 | 5.23MB | 社区口碑极好（28k stars），体积 4.5MB；适合 AdGuard Home 用户 |
+| HaGeZi's Threat Intelligence Feeds | ok | S | 4.20 | 刚刚 | 18.27MB | 唯一实测体积 36MB，远超本库对单个订阅的体积预算，否决 |
 | Fanboy's Annoyance List | ok | A | 4.10 | 刚刚 | 2.09MB | EasyList 体系的干扰清理，与 AdGuard Annoyances 二选一即可 |
-| uniartisan's Privacy List | ok | A | 4.05 | 刚刚 | 17.96MB | 中文隐私与追踪规则，实测 13MB；可作为 privacy 维度的第三来源，但体积代价高 |
-| REIJI007 Adblock-Rule-Collection | ok | A | 3.75 | 刚刚 | 55.88MB | 实测 75MB 的全量聚合，许可证不明确，否决 |
-| Silentely AdBlock-Acceleration | ok | A | 3.70 | 刚刚 | 6.34MB | 内容为 AdGuard Base 的再分发，与已收录源重复，否决 |
-| 217heidai AdBlock Filters | stale | B | 3.33 | 47 天前 | 5.72MB | 7.7k stars，聚合 anti-AD / EasyList China 等；适合只订阅一条的用户，但与本库已有源大量重叠 |
-| NEO DEV HOST | ok | B | 3.25 | 刚刚 | 6.99MB | 只有 hosts 格式，浏览器订阅无法直接使用，否决 |
-| OISD Big | ok | B | 3.02 | 刚刚 | 4.39MB | 以低误杀著称的 DNS 合集；纯域名格式，体积 4.9MB |
-| GOODBYEADS | stale | B | 2.83 | 52 天前 | 8.97MB | 近 2k stars 的中文综合规则，实测 9.4MB；体积偏大，暂列候选 |
-| I don't care about cookies | stale | C | 2.35 | 42 天前 | 0.74MB | 自 2023 年起对任何 UA 都返回 403，上游已停止分发 ABP 订阅；改用 EasyList Cookie，仓库中保留旧文件仅为兼容历史订阅 |
-| 1Hosts Lite | stale | C | 2.28 | 103 天前 | 2.24MB | 移动端与 IoT 场景常用；更新节奏较慢（近 2 个月无提交） |
-| Google 中文搜索结果屏蔽 | unreachable | C | 2.08 | 281 天前 | - | uBlacklist 语法，不是 ABP/uBO 过滤规则，否决 |
+| uniartisan's Privacy List | ok | A | 4.05 | 刚刚 | 18.35MB | 中文隐私与追踪规则，实测 13MB；可作为 privacy 维度的第三来源，但体积代价高 |
+| REIJI007 Adblock-Rule-Collection | ok | A | 3.75 | 刚刚 | 56.33MB | 实测 75MB 的全量聚合，许可证不明确，否决 |
+| Silentely AdBlock-Acceleration | ok | A | 3.70 | 刚刚 | 6.41MB | 内容为 AdGuard Base 的再分发，与已收录源重复，否决 |
+| NEO DEV HOST | ok | B | 3.25 | 刚刚 | 7.01MB | 只有 hosts 格式，浏览器订阅无法直接使用，否决 |
+| 217heidai AdBlock Filters | stale | B | 3.13 | 53 天前 | 5.72MB | 7.7k stars，聚合 anti-AD / EasyList China 等；适合只订阅一条的用户，但与本库已有源大量重叠 |
+| OISD Big | ok | B | 3.02 | 刚刚 | 4.45MB | 以低误杀著称的 DNS 合集；纯域名格式，体积 4.9MB |
+| GOODBYEADS | stale | B | 2.83 | 58 天前 | 8.97MB | 近 2k stars 的中文综合规则，实测 9.4MB；体积偏大，暂列候选 |
+| I don't care about cookies | stale | C | 2.35 | 49 天前 | 0.74MB | 自 2023 年起对任何 UA 都返回 403，上游已停止分发 ABP 订阅；改用 EasyList Cookie，仓库中保留旧文件仅为兼容历史订阅 |
+| 1Hosts Lite | stale | C | 2.28 | 109 天前 | 2.24MB | 移动端与 IoT 场景常用；更新节奏较慢（近 2 个月无提交） |
+| Google 中文搜索结果屏蔽 | unreachable | C | 2.08 | 288 天前 | - | uBlacklist 语法，不是 ABP/uBO 过滤规则，否决 |
 | ADgk 手机广告过滤 | unreachable | C | 2.05 | - | - | 仓库与订阅地址均已不可达，否决 |
-| BlueSkyXN AdGuardHomeRules | unreachable | C | 1.78 | 356 天前 | - | 本质是对本库同款上游的再镜像，无新增维度，且近 2 年无提交，否决 |
+| BlueSkyXN AdGuardHomeRules | unreachable | C | 1.78 | 363 天前 | - | 本质是对本库同款上游的再镜像，无新增维度，且近 2 年无提交，否决 |
 
 ## 自动搜索发现
 
@@ -77,10 +77,11 @@
 
 | 仓库 | Stars | 最近提交 | 探测到的订阅文件 |
 | --- | --- | --- | --- |
-| Stevoisiak/Stevos-AI-Blocklist | 1143 | 2026-12-14 | - |
-| List-KR/List-KR | 253 | 2026-12-14 | https://raw.githubusercontent.com/List-KR/List-KR/HEAD/filterslists/adblocking/filters-share/specific_ELEMHIDE.txt |
-| blocklistproject/Lists | 5169 | 2026-10-27 | https://raw.githubusercontent.com/blocklistproject/Lists/HEAD/adguard/malware-ags.txt |
-| yokoffing/filterlists | 3696 | 2026-10-12 | - |
-| ukrainianfilters/lists | 117 | 2026-12-05 | - |
-| Johnshall/Shadowrocket-ADBlock-Rules-Forever | 32917 | 2026-12-13 | - |
-| zhouzhouprogram/Shadowrocket-ADBlock-Rules | 876 | 2026-12-13 | - |
+| LanikSJ/ubo-filters | 106 | 2026-12-21 | https://raw.githubusercontent.com/LanikSJ/ubo-filters/HEAD/filters/cookies-list.txt |
+| durablenapkin/scamblocklist | 130 | 2026-12-21 | - |
+| blocklistproject/Lists | 5167 | 2026-10-27 | https://raw.githubusercontent.com/blocklistproject/Lists/HEAD/adguard/malware-ags.txt |
+| yokoffing/filterlists | 3706 | 2026-10-12 | - |
+| Stevoisiak/Stevos-AI-Blocklist | 1163 | 2026-12-21 | - |
+| ukrainianfilters/lists | 118 | 2026-12-05 | - |
+| Johnshall/Shadowrocket-ADBlock-Rules-Forever | 33094 | 2026-12-20 | - |
+| zhouzhouprogram/Shadowrocket-ADBlock-Rules | 877 | 2026-12-20 | - |
