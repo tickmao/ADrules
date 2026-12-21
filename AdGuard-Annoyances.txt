@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: awx5ArZproFaa0uPrQoAxg
-! Diff-Path: ../patches/14/14-s-1797783164-3600.patch
+! Checksum: 7sdUqcdn5BosQLswQPnWAg
+! Diff-Path: ../patches/14/14-s-1797812400-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.90.50
-! TimeUpdated: 2026-12-20T16:09:57+00:00
+! Version: 2.2.90.54
+! TimeUpdated: 2026-12-21T00:18:01+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2605,6 +2605,9 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+pte.pl##+js(set-cookie, privacyPolicy, true)
+fundacjapkobp.pl###PKOBP-Modal-Cookie
+||flamingo-doenerhaus.de/js/consent.js
 text-to-speech.online##+js(set-local-storage-item, vcc-window, accepted)
 ||ionos.com/t/privacyconsent/js/privacyconsent.js
 unogs.com##div[data-bind="visible:eucookie"]
@@ -2753,7 +2756,7 @@ ismalicious.com##div[data-consent-slot]
 scyzoryki.net###cookies-new
 ws-elektronika.pl###privacy-block
 ws-elektronika.pl###privacy-message
-subanalyzer.com##section[data-cookie-banner]
+breitbandmessung.de,subanalyzer.com##section[data-cookie-banner]
 pavlus.com###pavlus-consent
 vpnjantit.com###vj-consent
 frogum.com###qoliber-gdpr-cookie-consent
@@ -3502,7 +3505,7 @@ afyonpostasi.com.tr##.cookie-consent-body
 infrawire.net##.sm\:w-auto.sm\:p-4.z-\[99999\]
 falabella.com.pe##.overlay-popover
 spid.center##div[class^="_"]:has(> a[href="/privacy"])
-pigeoncast.com,cinobo.com,seyredelim.com,cinobo.pl,mining.sandvik##div[data-consent-banner]
+igraal.pl,pigeoncast.com,cinobo.com,seyredelim.com,cinobo.pl,mining.sandvik##div[data-consent-banner]
 skyscanner.at,skyscanner.cz,skyscanner.de,skyscanner.dk,skyscanner.fi,skyscanner.ie,skyscanner.no,skyscanner.pl,skyscanner.se,skyscanner.net,skyscanner.*##body:style(overflow: auto !important; padding-right: 0 !important; position: static !important; touch-action: auto !important)
 skyscanner.at,skyscanner.cz,skyscanner.de,skyscanner.dk,skyscanner.fi,skyscanner.ie,skyscanner.no,skyscanner.pl,skyscanner.se,skyscanner.net,skyscanner.*##.consent-banner-wrapper:style(display: none !important;)
 bezpiecznewybory.pl##+js(set-local-storage-item, cookiesRejected, true)
@@ -15708,7 +15711,7 @@ adwokat-obrebski.pl##.ct-ultimate-gdpr-cookie-fullPanel-overlay
 pri.org###cta_prompt_bottom
 antoineonline.com###ctl00_overlay
 doodle.com###d-cookiesWarningAdsLayout
-mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
+hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 amazon.com.tr,amazon.ca,amazon.co.uk,amazon.de,amazon.es,amazon.fr,amazon.in,amazon.it###desktop-banner-stripe
 paradoxplaza.com###disablingDiv
 lamborghini.com,auction.fr###disclaimer-cookie
@@ -18195,7 +18198,7 @@ zamekgrodno.pl,sztolnie.pl##+js(set-constant, _ckyConfig, undefined)
 odido.nl##+js(abort-current-script, jQuery, #cookiePopup)
 teknokutu.com,i-kolobrzeg.pl##+js(set-cookie-reload, cookieConsent, accepted)
 app.erevie.pl##+js(set-cookie, cookies-accept, 1)
-mhwm.pl##+js(set-cookie, declineOwnCookiesCookie, 1)
+ekonomista.pte.pl,mhwm.pl##+js(set-cookie, declineOwnCookiesCookie, 1)
 schwurbeltreff.de##+js(set-local-storage-item, cookieGrant, 1)
 comiccave.de##+js(set-cookie, mnd-cookie-accepted-comiccavede1, 1)
 ksef.podatki.gov.pl,etoll.gov.pl##+js(set-local-storage-item, cookieconsent_status, true)
@@ -37331,6 +37334,7 @@ connect.de,lastwordonsports.com,barcelonasecreta.com,wiwo.de,rocket-boys.co.jp,a
 !
 ! SECTION: Subscriptions - Regular rules
 !
+lac.co.jp##.entryInfoMagazine
 gamedrive.org##.gridlove-text-module-content > div:has(> a[href="https://join.gamedrive.org/discord"])
 kino.de##.alice-google-teaser
 androidauthority.com##div[data-content-wrapper] > div.e_4m:has(> a[href="https://andauth.co/AAGooglePreferredSource"])
@@ -48474,6 +48478,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+soup-stock-tokyo.com##.AppBadges
 duck.ai##section[data-testid="duckai-sidebar"] a[href^="https://duck.ai/browser"]
 duck.ai##section[data-testid="duckai-sidebar"] + section[class] form[data-chat-footer="true"] > div > aside[aria-label="Duck.ai works best in the private and free DuckDuckGo browser!"]
 upday.com##section[aria-label="App"]
@@ -56392,8 +56397,6 @@ businessinsider.in###corona-stage
 ! https://github.com/AdguardTeam/AdguardFilters/issues/60516
 eurosport.ru##.col-content div[class] > div[class]:has(> a[data-testid="infographic-link"])
 eurosport.ru##.col-content div[class] > div[class]:has(> a[data-testid="infographic-link"]) + p
-! https://github.com/AdguardTeam/AdguardFilters/issues/90572
-! https://github.com/AdguardTeam/AdguardFilters/issues/34115#issuecomment-497969885
 ! https://github.com/AdguardTeam/AdguardFilters/issues/58862
 ||cdn.viqeo.tv/embed?playerId=$domain=mail.ru
 ||viqeo.tv/js/vq_starter.js$domain=mail.ru
@@ -64765,8 +64768,6 @@ m.4khd.com##+js(adjust-setInterval, countdown, 1000, 0.001)
 m.4khd.com##+js(adjust-setTimeout, window.location.reload(), *, 0.05)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/207241
 00m.in##+js(adjust-setInterval, show, 1000, 0.001)
-! https://github.com/AdguardTeam/AdguardFilters/issues/207093
-gyanitheme.com##+js(adjust-setTimeout, /getElementById|gotoo/, *, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206610
 autotop.net##+js(adjust-setInterval, downloadContainer, *, 0.001)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206196
@@ -65370,9 +65371,6 @@ rethmic.com##+js(adjust-setInterval, sp-count-down, , 0.02)
 mcpedl.com##+js(adjust-setInterval, countdown, , 0.02)
 ! lostfilm - right menu, copy/highlight text
 lostfilm.life,lostfilm.download,lostfilmtv5.site,lostfilm.pro,lostfilm.uno,lostfilm.today,lostfilm.tv##+js(remove-attr, style|oncontextmenu, .body[itemprop])
-! https://github.com/AdguardTeam/AdguardFilters/issues/93040
-majidzhacker.com##+js(adjust-setInterval, gotolink, , 0.02)
-majidzhacker.com##+js(adjust-setInterval, btngetlink, 30, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92167
 forexrw7.com,fx-22.com,linkjust.com##+js(adjust-setInterval, sec--, , 0.001)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92141
@@ -65600,9 +65598,6 @@ pngitem.com##+js(adjust-setTimeout, adpop-content-left, , 0.02)
 zedge.net##+js(adjust-setInterval, (i-1), , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57596
 br0wsers.com##+js(adjust-setInterval, show_ag, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/57423
-ph.tpaste.net##+js(adjust-setInterval, #countdown, , 0.02)
-ph.tpaste.net##+js(adjust-setInterval, progressbar, 30, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/57280
 tr.link##+js(adjust-setInterval, timer, 700, 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/56976
@@ -65627,7 +65622,6 @@ memoriadatv.com##+js(adjust-setTimeout, countdown, , 0.02)
 www.ixbt.com##+js(remove-attr, onclick, .rebrand_article_content_block > div[align="center"] > a.big_img\,a.resize-image)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/53513
 urapk.com##+js(adjust-setInterval, sec--, , 0.02)
-! https://github.com/AdguardTeam/AdguardFilters/issues/53501
 ! https://github.com/AdguardTeam/AdguardFilters/issues/53444
 filehorse.com##+js(adjust-setTimeout, dlcntdwn, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/53259
@@ -65650,7 +65644,7 @@ wallpaperplay.com##+js(adjust-setInterval, #download_menu, , 0.02)
 apkmos.com##+js(adjust-setInterval, downloadButton, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/62192
 ! https://github.com/AdguardTeam/AdguardFilters/issues/50148
-lnk.parts,lnk.news##+js(adjust-setInterval, r--, , 0.02)
+lnk.news##+js(adjust-setInterval, r--, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/50105
 sammobile.com##+js(adjust-setInterval, showDownloadButton, , 0.02)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/49717
