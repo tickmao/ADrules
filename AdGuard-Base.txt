@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: vjffe8dyFCMBC1PwS21bcA
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798024202-3600.patch
+! Checksum: 4L1wbXuNQvEgiUs6pVEoEQ
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798052924-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.13.59
-! TimeUpdated: 2026-12-23T11:08:44+00:00
+! Version: 2.5.13.67
+! TimeUpdated: 2026-12-23T19:07:30+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -23,6 +23,7 @@
 !
 !
 !
+||agentlik.az^$3p
 ||obviouswait.com^
 ||gpwcfnpuhfx.com^
 ||adlbnbntyyvvti.com^
@@ -15929,6 +15930,10 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250240
+@@||authenticateme.xyz^$generichide
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=authenticateme.xyz
+@@||pagead2.googlesyndication.com/pagead/managed/js/adsense/$domain=authenticateme.xyz
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250243
 ||westernjournal.com/_scrybr/v*/display/modals.json
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250395
@@ -17091,9 +17096,6 @@ jsfiddle.net##+js(set-constant, _carbonads.reload, noopFunc)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218368
 qtws.uuss.uk##+js(no-setTimeout-if, localStorage)
 qtws.uuss.uk##.popup-iframe
-! https://github.com/AdguardTeam/AdguardFilters/issues/218197
-!+ PLATFORM(ios, ext_android_cb, ext_safari, ext_ublock)
-authenticateme.xyz#@#.googleAd
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218115
 freecourse.pro#@#.googleads
 freecourse.pro##+js(abort-current-script, document.querySelector, window.getComputedStyle)
@@ -17461,7 +17463,10 @@ pormo.xyz,webseriessex.com###myTestAd:style(height: 1px !important;)
 pormo.xyz,webseriessex.com##+js(no-setTimeout-if, .clientHeight)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206226
 ||imasdk.googleapis.com/js/sdkloader/ima3.js$script,redirect=google-ima.js,domain=smoothpre.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/250457
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206194
+donghuaworld.com#@#.ad-space:not(.textads)
+donghuaworld.com#@#.adunit
 ||donghuaworld.com/wp-content/plugins/no-adblock-access/detector.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/206073
 pokemon-project.com##+js(remove-node-text, script, closePlayer)
@@ -25014,6 +25019,8 @@ auto.am##.azd-top
 ##.ainsyndication
 az##.makerekframe
 !
+valyuta.az##div:has(> script[src*="api.agentlik.az/"])
+valyuta.az##.agentlik-slot
 azerbusiness.az##.azb-ad
 ||globalpromo.az/placements.js$domain=baku.ws
 ||day.az/ads/
@@ -38717,6 +38724,7 @@ kat.*,kickass.*,kickass2.*,kickasstorrents.*,kat2.*,kattracker.*,thekat.*,thekic
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/pull/245874
 ! vidara, often changed
 ! https://github.com/AdguardTeam/AdguardFilters/issues/243741
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248114
@@ -43093,6 +43101,7 @@ endfield.gg,expedition33.gg,cookierun.gg,dcworldscollide.gg,destiny2zone.com,dig
 !
 ! Newsquest Media Group
 !
+! Reach PLC
 !
 ! iOS/Safari compatible rules
 !
@@ -43430,6 +43439,16 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+boyfriend.tv##+js(remove-node-text, script, openAd)
+boyfriend.tv##+js(set-session-storage-item, bnr_schat, true)
+boyfriend.tv##.news-ticker-strip
+boyfriend.tv##.media-listing-grid > li:not(.js-pop, .main-see-more-amateur-videos)
+boyfriend.tv##.video-meta-panel > div:has(> div[style] > span[title="FapHouse"])
+krem.com##.old-ad__inner
+krem.com##.old-article__adhesion
+krem.com##.old-grid__module-sizer_name_taboola
+radio.at,radio.dk,radio.es,radio.fr,radio.it,radio.pt,radio.se##div[data-testid="ad-leaderboard-holder"]
+radio.at,radio.dk,radio.es,radio.fr,radio.it,radio.pt,radio.se##div[data-ad-reserve]
 cbssports.com##div[data-component="SiteTopAd"]
 ||wowroms.com/arkzup-modal/
 ||vast.*.com/t/*?SpotName=$xhr,3p
@@ -44129,7 +44148,7 @@ xflms.com##div[data-slot]
 lyricsly.in##.ad-console-box
 lyricsly.in##.sticky-anchor-ad
 ||estaticos01.gays-cruising.es/recursos/tres-doce.js
-fmodsfile.com,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,porn3dx.com,porner.io,yesporn.io,nexify-zone.com,4khd.com,wallpaperalchemy.com##+js(no-window-open-if, _blank)
+doge.devs.surf,fmodsfile.com,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,porn3dx.com,porner.io,yesporn.io,nexify-zone.com,4khd.com,wallpaperalchemy.com##+js(no-window-open-if, _blank)
 ||hockeyslovakia.sk/sk/bannerimg/
 fakta.id,datapendidikan.com,urlwebsite.com##div.mx-auto:has(> ins.adsbygoogle)
 mangaball.com##.w-full:has(> div[class] > span.uppercase > span:contains(Advertisement))
@@ -71611,6 +71630,8 @@ implbits.com#@#.banner_container
 !
 ! NOTE: Specific rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250415
+! aglint-disable-next-line
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249970
 ! aglint-disable-next-line
 ! edpb.europa.eu error 403
