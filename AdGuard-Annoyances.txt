@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: OFRTigSIsbAJK/8ZjWB8pw
-! Diff-Path: ../patches/14/14-s-1798153853-3600.patch
+! Checksum: 62cdgPRb504j2MHE+efyBA
+! Diff-Path: ../patches/14/14-s-1798193479-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.7
-! TimeUpdated: 2026-12-24T23:08:34+00:00
+! Version: 2.2.91.11
+! TimeUpdated: 2026-12-25T10:09:00+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2606,6 +2606,7 @@ popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppoz.pl,dobreliski
 !
 ! NOTE: Regular rules
 !
+viascreens.com###vs-consent
 lenouveleconomiste.fr##.cookie-bandeau
 linkedin.com##section ~ div.hasBreakWordsNoHyphen > div > div[aria-label] ~ div:has(a[href*="/settings/member-cookies"])
 shifter.io##+js(remove-node-text, script, shifter-cmp-root)
@@ -5510,7 +5511,7 @@ pepper.pl##.zIndex--modal.popover--layout-fixed-bottomSheet:has(.vue-portal-targ
 pepper.pl##.popover-cover.zIndex--modal:empty:has(+ .zIndex--modal.popover--layout-fixed-bottomSheet .vue-portal-target > .flex > button[data-t="showCookiesSettings"]):style(display: none !important;)
 sber.ru,sberbank.ru,sberbank.com##+js(set-cookie, sbrf.pers_notice, 1)
 pionergame.com##+js(set-cookie, ca, true)
-despy.app,remover.bg,streethosting.com.br,patchmyrom.com,cuffway.us,bluemail.me,chargeandsleep.com,thingtesting.com##div[aria-label="Cookie notice"]
+digiparser.com,despy.app,remover.bg,streethosting.com.br,patchmyrom.com,cuffway.us,bluemail.me,chargeandsleep.com,thingtesting.com##div[aria-label="Cookie notice"]
 brandirectory.com##.app-cookie-banner--banner
 playinzoi.com##.csm
 supereyes.ru##.s-cookes
@@ -14052,7 +14053,7 @@ schwaebische.de##body.tc-modal-open:style(overflow: visible !important;)
 schwaebische.de##div[class*="tc-privacy-"]:not([style]):style(display: none !important;)
 cleverklagen.de,tuenti.ec,lopes.com.br,crysis.com##.cookiemodal
 pokemongolive.com,nianticlabs.com##ark-cookiebar
-mgkl.ru,plusanime.com,wefry.ru,de-tero.ru,apexstreaming.org,hongqi.ru,callibri.ru,app.pitbot.pl,bnb.by,webcomicsapp.com,banggood.com,wbg.nuernberg.de,texterra.ru,medcentr-tula.ru,comparai.com.br,spimovel.com.br,ege-study.ru##.modal-cookie
+bootshaus.ticket.io,mgkl.ru,plusanime.com,wefry.ru,de-tero.ru,apexstreaming.org,hongqi.ru,callibri.ru,app.pitbot.pl,bnb.by,webcomicsapp.com,banggood.com,wbg.nuernberg.de,texterra.ru,medcentr-tula.ru,comparai.com.br,spimovel.com.br,ege-study.ru##.modal-cookie
 macupdate.com##.mu_cookie
 kleankanteen.ru.com###client-cookies-notice
 go2bus.ru###useragreement
@@ -37215,6 +37216,7 @@ aol.com##.banner-active:style(margin-top: 0 !important;)
 ! Genegic rules
 ! SECTION: Subscriptions - Generic
 !
+##a[href^="https://www.google.com/preferences/favorites?"]
 ##a[href^="https://profile.google.com/cp/"]
 ##.mntl-follow-google-profile
 ##a[href^="https://news.google.com/publications/"]
@@ -37375,6 +37377,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+film4k.net##aside[aria-label="Tham gia cộng đồng Film4k"]
 lenouveleconomiste.fr##div[aria-label="Offre d'abonnement"]
 ouest-france.fr##.su-newsletter-subscription
 lalibre.be##.ap-GoogleLinks
@@ -37447,7 +37450,6 @@ coastandfell.co.uk###gatsby-focus-wrapper > div.fixed.bottom-4:has(> div.relativ
 coastandfell.co.uk##main > section.bg-cf-green-dark:has(> div[class] form[name="newsletter"])
 news.tv-asahi.co.jp##.btn-google-preferred-sources
 nsp.ru##.social-buttons-footer
-gigazine.net,gamespark.jp,autoblog.com,quifinanza.it,jiji.com##a[href^="https://www.google.com/preferences/favorites?"]
 stadt-bremerhaven.de##.caschy-hinweis
 britannica.com##.js-preferred-source-button
 forbesjapan.com##.preferred-sources-cta
@@ -48535,6 +48537,8 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+||birgun.net/assets/js/uygulama-popup.min.js
+birgun.net##.mx-auto > section[data-section="app-download"]
 krem.com##div.old-grid__cell > div.old-grid__module[data-analytics-name^="Story-"]:has(> div > div[data-tb-region])
 radio.at,radio.dk,radio.es,radio.fr,radio.it,radio.pt,radio.se##section[data-testid="home-app-dl-section"]
 alodokter.com##.banner-footer
