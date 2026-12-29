@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: QrL495BSh5sAotYug0FFDw
-! Diff-Path: ../patches/14/14-s-1798549879-3600.patch
+! Checksum: lIKZEbAQEW6byWIiGC5ilA
+! Diff-Path: ../patches/14/14-s-1798575027-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.53
-! TimeUpdated: 2026-12-29T13:09:10+00:00
+! Version: 2.2.91.59
+! TimeUpdated: 2026-12-29T20:08:46+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -2614,6 +2614,7 @@ sklep.fipro.pl,popownia.pl,e-zabawkowo.pl,all4safe.com.pl,konsmetal.pl,sklep-ppo
 !
 ! NOTE: Regular rules
 !
+linkedin.com###sdui-google-one-tap-consent-wrapper
 ||bad-saarow.de/modules/contrib/loom_cookie/
 reyoho.ru##.wf-cookie-bar
 baden-wuerttemberg.de##.default-modal__overlay
@@ -2670,7 +2671,7 @@ ggsel.net##dialog[data-testid="cookie-banner-dialog"]
 chipsaway.co.uk##.cookie-modal:style(display: none !important;)
 chipsaway.co.uk##.cookie-modal-shown:style(overflow: auto !important;)
 ||soymarketingultra.com/wp-content/themes/astra-child/assets/mu-consent.js
-shop.lunacy.ru,commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
+shop.lapochka.team,shop.lunacy.ru,commo.yandex.ru,alice.yandex.ru##div[data-testid="CookieAgreement"]
 snusblast.co.uk###sts-cookie-consent-banner
 getmatch.ru##div[class^="landing-cookie-banner-module"]
 ||amatulli.de/theme/*/js/arv-consent-tool/
@@ -10353,7 +10354,7 @@ suslusozluk.com###lightsout:style(display: none!important;)
 attac.de,kan-therm.com##html:style(overflow: auto !important; position: unset !important;)
 frankfurt.de,attac.de,kan-therm.com##.reveal-overlay:style(display: none !important;)
 tadmar.pl##.cookies-accept-info
-1-ofd.ru,permira.com,cartetika.ru,imperialorchestra.ru,scan.com.ru,checkscan.ru,mondlicht-studios.de,re-books.ru,practicum.com,jush.pl##body .t972__banner
+lapochka.team,1-ofd.ru,permira.com,cartetika.ru,imperialorchestra.ru,scan.com.ru,checkscan.ru,mondlicht-studios.de,re-books.ru,practicum.com,jush.pl##body .t972__banner
 coi.gov.pl,odrabiamy.pl,interacty.me##div[class^="CookiesBanner_"]
 discoverychannel.com.tr###dni-notifications
 trademachines.de##.tm-cookie-dialog-root
@@ -18883,6 +18884,8 @@ poznancongresscenter.pl,arenapoznan.pl,garden-city.pl,city-marketing.pl,ideaexpo
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250870
+@@||cdn.cookielaw.org/consent/$domain=payback.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250533
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=assetstore.unity.com
 @@||cdn.cookielaw.org/consent/*.json$domain=assetstore.unity.com
@@ -37404,6 +37407,7 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+sparhandy.de,deinhandy.de##.MuiContainer-disableGutters:has(> div:only-child > div:only-child > article:only-child > .card-type-bannerCompact:only-child > a[href^="https://api.whatsapp.com"])
 macrobusiness.com.au##button[aria-label*="preferred source on Google"]
 dartsnieuws.com##div.fixed.inset-0:has(button[data-modal-toggle="authentication-modal"][aria-label="Sluiten"])
 game8.co##a[href^="https://www.youtube.com/@game8reviews"]
@@ -38332,7 +38336,7 @@ jcp.or.jp###header_banner
 manofmany.com##.mom-hidden-auth:has(> div[class] form > input[name="email"])
 manofmany.com##div.grid > div.mom-border:has(> div[class] > div.grid > a[href^="https://profile.google.com/cp/"])
 tob.news##.spc-social-follow-inline
-engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
+slashfilm.com,engadget.com,thetakeout.com,jalopnik.com,thelist.com,mashed.com,slashgear.com##.add-on-google-widget
 insider-gaming.com##.entry-content > figure.wp-block-embed ~ p:has(> a[href^="https://insider-gaming.com/subscribe"])
 marca.com##a[href^="https://www.google.es/preferences/source?q="]
 deview.co.jp##.to-lineguide-link
@@ -39747,7 +39751,7 @@ efsyn.gr##body > div[id^="popup-"]:has(iframe[src^="https://link.argoncrm.com/wi
 prmira.ru##.tg-banner_mobile
 prmira.ru##.matter-after > .typo-class
 prmira.ru##.matter-after > div:not([class]):not([role]):has(> div[class^="Subscribe_subscribe"])
-pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
+howpremium.com,pasqualepillitteri.it,reich-der-spiele.de##aside[aria-label="Newsletter"]
 thefoodieaffair.com##.optin-fd
 themediterraneandish.com##.block-newsletter-share
 feedmephoebe.com##.ck-yellow
@@ -44629,7 +44633,7 @@ elespectador.com##.Button_googleAlert
 elespectador.com##.BannerNewsletter
 semana.com##.footer-google-news
 jooble.org##div[data-test-name="_subscriptionWidget"]
-creativespirits.info###exit-intent
+datenrettungsspezialist.de,creativespirits.info###exit-intent
 sloanreview.mit.edu##.welcome-box
 ukrinform.*##.projectsBlock
 lotto.it##.newletterModal:style(display: none !important;)
@@ -48587,6 +48591,7 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+patreon.com##._SmFFW_buttonContainer
 faz.net##.cp-popup-content[data-title="KK-App"]
 startpage.com##.hero-bottom-promos
 jobcrawls.com##.jc-app-banner
@@ -53790,7 +53795,7 @@ coinmarketcap.com##div[cmc-ui-portal] > div > div[class] > a[href="https://senso
 cian.ru##div[data-name="PinnedButton"]
 cian.ru##div[data-name="DownloadAppBanner"]
 suno.com##div[aria-label="Mobile App Banner"]
-mos.jp,travel.navitime.com##.app-dl
+sale.heyagoto.com,mos.jp,travel.navitime.com##.app-dl
 travel.navitime.com##.guide-app-appeal-content
 travel.navitime.com##.travel-app-smart-app-banner
 foxford.ru##+js(set-cookie, wiki_app_banner_viewed, true)
@@ -58259,6 +58264,8 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+fireload.com###file-content > div.file-container > div.cta:has(span.action > a[href="/upgrade"])
+thewrap.com##.site-header__promo-banner
 inagamingtv293.com###watermark
 gazeta.press##.b_header-promo_banner
 pochta.ru###tracking_right_history
