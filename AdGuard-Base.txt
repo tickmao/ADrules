@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: xFJbTi+qyHf4ZGMuWrNo5g
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798503585-3600.patch
+! Checksum: ML3yXDT7q9uHUsClAPMxlg
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798549883-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.14.87
-! TimeUpdated: 2026-12-29T00:19:05+00:00
+! Version: 2.5.15.0
+! TimeUpdated: 2026-12-29T13:10:05+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -23,6 +23,8 @@
 !
 !
 !
+||ads.vidoomy.com^
+||xjfdxjt.click^
 ||bingebang.domains^
 ||static.scptp10.com^
 ||t.vlmai-5.com^
@@ -16550,6 +16552,10 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250846
+inkonthemap.org#@#.sponsored-ad
+inkonthemap.org#@#.ad_unit
+inkonthemap.org#@#.ad-slot
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250777
 elaoffcial.com##.wpsp-ad-blocker-alert-active
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250744
@@ -16634,10 +16640,6 @@ dzapk.com#@#.google-ads
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248756
 @@||suikora.com^$generichide
 suikora.com##+js(prevent-fetch, /\.(ico|js)$/)
-! https://github.com/AdguardTeam/AdguardFilters/issues/248698
-!+ NOT_PLATFORM(ios, ext_android_cb, ext_safari)
-clksz.com##.banner-inner
-clksz.com##+js(addEventListener-defuser, DOMContentLoaded, /AdBlock/i)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248718
 iwanttfc.com##+js(json-prune, ads adsUrl)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248604
@@ -37789,10 +37791,6 @@ cap3.sbs,cap3.monster##+js(addEventListener-defuser, click, ()}, elements, .art-
 cap3.sbs,cap3.monster##+js(no-setTimeout-if, adsbygoogle)
 cap3.sbs,cap3.monster##+js(no-window-open-if)
 cap3.sbs,cap3.monster##+js(no-setTimeout-if, (""\,!1), 100)
-! https://github.com/AdguardTeam/AdguardFilters/issues/208478
-rophim.me##.sspp-area
-rophim.me##.sspp-modal
-rophim.me##.modal-backdrop
 ! https://github.com/AdguardTeam/AdguardFilters/issues/205622
 nhutgg.com##+js(set-constant, CheckAdsBlocked, noopFunc)
 nhutgg.com##+js(set-constant, checkDomain, noopFunc)
@@ -37813,6 +37811,12 @@ animevietsub.*##.video-ad-layer
 animevietsub.*##center > a[target="_blank"] > img
 animevietsub.*##+js(set-cookie, popupOpened, true)
 !
+rophim10.tv##.adserver
+rophim10.tv##.sspp-area
+rophim10.tv###ad-poster
+||rophim*.tv/c-asyncjs.php^$script
+||streamxx.net/api/v*/public/normal-ads?
+||cloudfront.net/*.webp^$domain=rophim10.tv
 bluphim.cam,bluphim.*##.wpm-ads
 ||bluphim.*/wp-content/themes/movie-theme/assets/js/my-catfish-script.js
 ||bluphim.*/wp-content/uploads/*.gif^$image,~3p
@@ -43618,8 +43622,9 @@ triblive.com###storyContent > div[data-type="float"][data-stn-player]
 ! START: Ad-Shield ad reinsertion
 ! SECTION: Ad-Shield
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250658
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250615
-||tetra-cube.com/app-*.js?a=
+||com/*-*/*.js?a=$script,~3p,domain=tetra-cube.com|learncpp.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246257
 .com/_default~widgets/$script,3p,domain=nicovideo.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246579
@@ -44072,6 +44077,23 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+macrobusiness.com.au##div.w-full > div.mx-auto:has(> div > iframe[src^="//www.dianomi.com/smartads"])
+macrobusiness.com.au##div.w-full > div.mx-auto:has(> div.flex > div > div#nucleus_mb_trending_sidebar)
+macrobusiness.com.au##div.min-h-screen > div.md\:flex > div.hidden.mr-4:has(> div.h-full  div#desktop_right_1)
+macrobusiness.com.au##.min-h-screen > div > div.lg\:flex:has(> div.flex > div > div#homepage_1)
+autoevolution.com###_progfloat
+autoevolution.com##div[id^="morescroll_"] > div.nxart > div:has(> a[rel="nofollow noopener"])
+game8.co##a[href^="https://game8global.com/ads"]
+animecorner.me##section[data-ac-placement]
+dualshockers.com##.footer_block_ad
+dualshockers.com##.ds-homepage-belowfeatured_ad
+dualshockers.com##.ds-article-layout__sidebar-trending-ad
+8bitdigi.com##.sidebar > .widget:has(.adsbygoogle, .wpcnt > .wpa)
+||public-api.wordpress.com/wpcom/v2/sites/*/adflow/conf/$script
+||s0.wp.com/wp-content/blog-plugins/wordads-classes/js/watl-v2.js
+||fapadise.com/public/assets/banners/
+fapadise.com##a[href="/r/sex-cams/"]
+fapadise.com##.fd-ad
 pixhost.cc##aside[class$="-ad"]
 viper.to##+js(abort-current-script, Document.prototype.createElement, var pick = banners)
 viper.to###ad_global_below_navbar
@@ -44800,7 +44822,7 @@ xflms.com##div[data-slot]
 lyricsly.in##.ad-console-box
 lyricsly.in##.sticky-anchor-ad
 ||estaticos01.gays-cruising.es/recursos/tres-doce.js
-doge.devs.surf,fmodsfile.com,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,porn3dx.com,porner.io,yesporn.io,nexify-zone.com,4khd.com,wallpaperalchemy.com##+js(no-window-open-if, _blank)
+pornouzz.com,doge.devs.surf,fmodsfile.com,isbfga.store,faselhd.cc,scanwp.net,viddown.net,yt-shorts-dl.com,porn3dx.com,porner.io,yesporn.io,nexify-zone.com,4khd.com,wallpaperalchemy.com##+js(no-window-open-if, _blank)
 ||hockeyslovakia.sk/sk/bannerimg/
 fakta.id,datapendidikan.com,urlwebsite.com##div.mx-auto:has(> ins.adsbygoogle)
 mangaball.com##.w-full:has(> div[class] > span.uppercase > span:contains(Advertisement))
@@ -47058,6 +47080,8 @@ betches.com##.mod-ad-htl
 libreshot.com##.section-inner:has(> .tag_ad_row)
 coolrom.com.au##table[width] > tbody > tr > td:has(> a[href^="/offers/"])
 6abc.com##.nav.sticky:style(top: 0px !important;)
+amazon.*##div[data-testid="dp-reviews-btf-desktop-ad-placement"]
+amazon.*##div[id^="ad-endcap"]
 amazon.*##div[data-card-metrics-id^="universal-hero-quick-promo_DetailPage_"]
 amazon.*###mobile-dp-ilm_feature_div_01
 ukaudiomart.com###page_top_content:has(> div[id^="div-gpt-"]:only-child)
@@ -57558,7 +57582,7 @@ news18.com##.pani-wid
 ||images.news18.com/static_news18/pix/ibnhome/news18/images/*_banner.jpg
 ||images.news18.com/static_news18/pix/ibnhome/news18/images/*-300X100.jpg
 ||camcam.cc/wp-content/plugins/dh-anti-adblocker/
-thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
+fapadise.com,thedailystar.net,topsitecam.com,imgpv.com,nhentai.to,hentaihaven.xxx,jerkmotion.com,vpsmetrics.com,videosdemadurasx.com,an1.com,getsetclean.in,sexgames.cc##a[rel~="sponsored"]
 ||mycartoonsexgames.com/thumbs/*/$image
 healthcare-digital.com,telcomagazine.com,technologymagazine.com,fintechmagazine.com,zerohedge.com##div[class^="Advert_"]
 dfiles.eu##iframe[width="240px"][height="800px"]
@@ -67628,8 +67652,8 @@ terashare.co##+js(no-window-open-if, !/sharing/link)
 ! Rule $referrerpolicy is required for apps, because source of ad servers is not detected and due to this regexp rules are not applied
 ! https://github.com/AdguardTeam/AdguardFilters/issues/189854
 ! https://github.com/AdguardTeam/AdguardFilters/issues/166718
-x.com##+js(json-prune, $.data..["entries"\,"items"][?(@.*["content"\,"itemContent"].*["ad_metadata_container"\,"adMetadataContainer"\,"advertiser_results"\,"advertiserResults"])])
-x.com##+js(json-prune, data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiser_results data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiserResults data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiser_results data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiserResults data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiser_results data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiserResults)
+x.com##+js(json-prune, $[?(@.data||@.result.value.data)]..data..["entries"\,"items"][?(@.*["content"\,"itemContent"].*["ad_metadata_container"\,"adMetadataContainer"\,"advertiser_results"\,"advertiserResults"])])
+x.com##+js(json-prune, data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiser_results data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiserResults data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiser_results data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiserResults data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiser_results data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiserResults [].result.value.data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiser_results [].result.value.data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiserResults [].result.value.data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiser_results [].result.value.data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiserResults)
 ! Home timeline ads
 ! Thread ads
 ! Media timeline ads
@@ -72584,7 +72608,7 @@ implbits.com#@#.banner_container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222992
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222776
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222354
-! https://github.com/AdguardTeam/AdguardFilters/issues/222688
+! https://github.com/AdguardTeam/AdguardFilters/issues/250637
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222680
 ! https://github.com/AdguardTeam/AdguardFilters/issues/222331
 ! https://github.com/AdguardTeam/AdguardFilters/issues/221464
