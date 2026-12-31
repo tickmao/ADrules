@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: 0PrnK2OfxuEf6rQhHjbI+Q
-! Diff-Path: ../patches/14/14-s-1798683171-3600.patch
+! Checksum: m9S+xpRpWzo/q/uS0XoJBw
+! Diff-Path: ../patches/14/14-s-1798719114-3600.patch
 ! Title: AdGuard Annoyances filter
 ! Description: Blocks irritating elements on web pages including cookie notices, third-party widgets and in-page pop-ups. Contains the following AdGuard filters: Cookie Notices, Popups, Mobile App Banners, Other Annoyances and Widgets.
-! Version: 2.2.91.71
-! TimeUpdated: 2026-12-31T02:11:08+00:00
+! Version: 2.2.91.78
+! TimeUpdated: 2026-12-31T12:10:19+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -9261,8 +9261,8 @@ lego.com###__next aside[class^="Modalstyles__Container"]:has(> div[aria-label="C
 lego.com##html > body:not(#style_important):style(overflow: auto !important; padding-right: 0 !important;)
 thetimes.co.uk##body:style(overflow: auto !important;)
 dts24.pl###elementor-popup-modal-304563
-evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##.cdk-overlay-container:style(display: none !important;)
-evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##html:style(overflow: auto !important; position: static !important;)
+xmtrading.com,evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##.cdk-overlay-container:style(display: none !important;)
+xmtrading.com,evium.de,u-bordeaux.fr,flyingblue.fr,ppk.pzu.pl##html:style(overflow: auto !important; position: static !important;)
 zinio.com##div[class^="CookiePolicyContainer-"]
 drogi.gddkia.gov.pl###c_popek
 alebranie.pl,gento.pl,kamar-kola.pl,vieridivani.pl,biznes.pwr.edu.pl,krakow.pl,grupaecon.pl,fisu.net,bikeforce.pl,relaislimonaia.it,starcom.pl,e-baseus.com,allplus.pl,corpus-analysis.com,fitatu.com,xurl.li,formazionepro.it,ookbee.com,nerogiardini.it,ottry.com,vutbr.cz,ujep.cz,muni.cz,sklep.kfd.pl,portaldrazeb.cz,stobklub.cz,eurotrucksimulator2.com,fio.cz,unica.esse3.cineca.it,americantrucksimulator.com,shop.bauerfitness.com,doshisha.ac.jp,milanreports.com,cheater.ninja,apetilo.com,assyst.app,turbopizza.cz,rsd.cz###cc_div
@@ -24865,8 +24865,6 @@ galactictec.com,seomaking.com,h-supertools.us,theseotools.net,seotoolslite.com,s
 galactictec.com,seomaking.com,h-supertools.us,theseotools.net,seotoolslite.com,seosystem.net,seospro.com,seoboxpro.com,webto.in,hashdigitaltools.com,prozed.com,prozed.com##.modal-backdrop
 bolognatoday.it##+js(no-setTimeout-if, adblock)
 igorslab.de##.ilab-adblocker-notice
-komiku.org###ab-overlay:style(display: none !important;)
-komiku.org##body:style(overflow: auto !important;)
 kongregate.com##body > div[class][style]:has(> div[class][style] > img[src$="warning_amber_24dp.png"])
 ipsw.dev##.fc-ab-root
 polytranslator.com##+js(addEventListener-defuser, np.detect)
@@ -37417,6 +37415,10 @@ gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences
 !
 ! SECTION: Subscriptions - Regular rules
 !
+luxurylaunches.com##div[aria-label="Follow and share Luxurylaunches"]
+matele.be##.matele-google-source
+harvardhealth.org##div[x-data="alpine_popups()"]:style(display: none !important;)
+harvardhealth.org##html, body.overflow-hidden:style(overflow: auto !important;)
 sportrbc.ru##.article__special_container
 autonews.ru,rbc.ru##.cta-socials-block
 rbc.ru##.cta-social-block
@@ -43882,7 +43884,7 @@ actualidadiphone.com###abn_singlestealer:has(> div.nav-youtube)
 super.ru##a[href="https://t.me/+xuW8HdGaoXU5Y2Uy"]
 chicagotribune.com##article > .container-display-inline-block:has(> .flex > input[data-arctrack="newsletterSignup"])
 wayfair.de##div[data-hb-id="Portal"]
-gamesindustry.biz###newsletters
+usnews.com,gamesindustry.biz###newsletters
 canberratimes.com.au###story-body + div.w-full > div[class^="mx-auto max-w"]
 canberratimes.com.au###metered-banner
 etonline.com##.story__sidebar  > div.block-ctd-mapp
@@ -47643,7 +47645,7 @@ photo-monster.ru###subSidebar
 astron.nl,tn.ru,novayagazeta.eu,world-devices.ru,realty.yandex.ru,education.yandex.ru,deeplearning.ai,embracer.com,kontur.ru,blog.aspose.com,earthsight.org.uk,infobus.*,biblio.com,acf.international,codastory.com,atbmarket.com,dogeat.ru,oggusto.com,pcsecrets.ru,paradoxplaza.com,beforeitsnews.com,nplus1.ru###subscribe
 problogbooster.com###subscribe-box-sbm
 dreamfancy.org###subscribe-css
-livelib.ru,buttondown.com,buttondown.email,the-village.ru,psychologies.ru###subscribe-form
+livelib.ru,the-village.ru,psychologies.ru###subscribe-form
 revistamarieclaire.globo.com,revistapegn.globo.com,epocanegocios.globo.com,vogue.globo.com,smh.com.au,theage.com.au###subscribe-newsletter
 chips-journal.ru##.subscribe-newsletter-simple
 loveandlemons.com,every.to,viture.com,vpntesting.com,magilev.by,bobruisk.ru,asiaplustj.info###subscribe-popup
@@ -48519,8 +48521,6 @@ mopria.org,audiomodern.com,musicalinc.de,mycopilot.ai,thomasmeyerhoefer.com,baka
 spiegel.de#@#:matches-path(/newsletter) a[href^="/newsletter/"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/200322
 @@||alp440.activehosted.com/f/embed.php$domain=openpeople.university
-! https://github.com/AdguardTeam/AdguardFilters/issues/184201
-buttondown.email#@##subscribe-form
 ! https://github.com/AdguardTeam/AdguardFilters/issues/187701
 @@||japanesewithaimee32741.activehosted.com/f/embed.php$domain=japanesewithaimee.com
 ! embedded.wishpondpages.com - in some cases it is useful
@@ -48606,6 +48606,11 @@ rxgo.com,alfastrah.ru,turkishairlines.com,atmos-tokyo.com,radarbox.com,ciceksepe
 !
 !
 !
+tracker.gg##div[style="width: 300px;"]:has(a[href^="https://download.overwolf.com/install/Download?"])
+tracker.gg##.area-aside-ad
+tracker.gg##.app-card
+tracker.gg##._apR4mQg
+jut-su.net##.appwin
 patreon.com##._SmFFW_buttonContainer
 faz.net##.cp-popup-content[data-title="KK-App"]
 startpage.com##.hero-bottom-promos
@@ -58279,6 +58284,8 @@ www.kinopoisk.ru##footer > div:has(> div > div[data-testid="kp-ui.amediateka-foo
 !
 ! SECTION: Self-promo - Regular rules
 !
+||api.shoppersdrugmart.ca/beauty/v2/shoppersdrugmart/media/ads
+jut-su.net##.prembn
 3tres3.com##.zona_publi:has(a[href="https://www.3tres3.com/en/events/strepto-suis-2026-3"])
 independent.co.uk###bfHomepagePopup
 independent.co.uk##div[data-component="HeaderSkyline"]
@@ -68354,6 +68361,7 @@ daddyhd.com##.sidebar__inner
 ||static.zdassets.com/web_widget/messenger/$domain=op.gg|p2pb2b.com|revouninstaller.com|sofiberi.pl
 litres.ru###call_support
 !
+rakuten.co.jp###chat_widget
 ossantl.my.id##.floatingchat-container-wrap
 ||cdn.askruna.ai^$domain=xpertbeauty.ro
 ||intaker.azureedge.net/widget/chat.min.js
@@ -68935,6 +68943,7 @@ subbota.ua##aside.sidebar > div[id^="custom_html-"]
 !   Really annoying only
 !
 sigame.vladimirkhil.com##.donateLink
+theamericanconservative.com##.tac-donation-popup
 news.denfaminicogamer.jp###articleBody > blockquote:has(> div.contentbtn-box > a[href^="https://paypal.me/"])
 git.gtahub.st###gt-announce:has(a[href="https://gtahub.st/donate"])
 dailykos.com##.dk-join-donate-cta
