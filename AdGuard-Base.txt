@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: KK9B3amiCxm3JCTD9pEePA
-! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798769580-3600.patch
+! Checksum: hW1YCMTSpYkKxjSLowBivg
+! Diff-Path: ../patches/2_without_easylist/2_without_easylist-s-1798809018-3600.patch
 ! Title: AdGuard Base filter
 ! Description: This filter is necessary for quality ad blocking.
-! Version: 2.5.15.61
-! TimeUpdated: 2027-01-01T02:11:55+00:00
+! Version: 2.5.15.72
+! TimeUpdated: 2027-01-01T13:09:13+00:00
 ! Expires: 5 days (update frequency)
 ! Homepage: https://github.com/AdguardTeam/AdGuardFilters
 ! License: https://github.com/AdguardTeam/AdguardFilters/blob/master/LICENSE
@@ -16555,6 +16555,9 @@ youporn.com##+js(remove-node-text, script, /window\.[\s\S]*?_zone_[\s\S]*?{"zone
 !
 ! NOTE: Regular rules
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/251074
+h-flash.com#@##ads_2
+h-flash.com#@#[id^="ads_"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250846
 inkonthemap.org#@#.sponsored-ad
 inkonthemap.org#@#.ad_unit
@@ -42047,7 +42050,7 @@ onlyporn.tube,pornhits.com##.xplepele:style(position: absolute !important; left:
 xxxporn.me##.kPYsnxpplayer-promo-col:style(visibility: hidden !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/135036
 h-flash.com##.nav + a[target="_blank"]:style(display: none !important;)
-h-flash.com##.pagehead:style(height: auto !important;)
+h-flash.com##.pagehead:style(height: 200px !important;)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/134599
 slideshare.net##.ad-notification:style(display: none!important;)
 slideshare.net##.slide-index:style(display: block !important;)
@@ -44084,6 +44087,9 @@ $image,3p,denyallow=googleapis.com,domain=vipbox1.org
 !
 ! NOTE: Specific rules
 !
+intellinews.com##.promo-slot
+||westmanga.my/img/0ads/
+westmanga.my##img.object-contain.cursor-pointer
 tierbuddy.com##.ts-ad
 azmen.com##.single-video-ad
 azmen.com##.az-wb-promo
@@ -44564,7 +44570,7 @@ bmwblog.com##.sticky-ad-widget-container
 bmwblog.com##div[id^="bmwbl-"]
 g2a.com##.inline-grid.text-foreground-subtitle > div[class$="size-3.5"]
 g2a.com###promo-banner
-vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vidara.to,net11.cc,oisauh.com,czzbgnw.com,allpornstream.com##+js(no-window-open-if)
+westmanga.my,vidaraa.cc,bfgouwq.blog,ogbnequ.com,goqbiqgfas.com,vidara.to,net11.cc,oisauh.com,czzbgnw.com,allpornstream.com##+js(no-window-open-if)
 straitstimes.com##div[id^="below-article-thumbnails-"]
 straitstimes.com##.container > div.mx-auto:has(> div#am-widget)
 softpedia.com##.ovllogin > div.wide260.ta_left > *:not(.anewuser1)
@@ -52514,7 +52520,6 @@ investorplace.com##.ipm-inline-ad
 custompc.com###nn_astro_wrapper
 ||novelcool.com/files/js/auto_ads.js
 gifer.com##article > div[style^="overflow: hidden; min-height:"][style*="background:"][style*="/gifer_adv."]
-h-flash.com##[id^="ads"]:style(position: absolute !important; left: -9999px !important;)
 h-flash.com##body > a[target="_blank"][rel="nofollow,noopener"]
 ||imobileporn.com^$domain=h-flash.com
 ||h-flash.com/data/image/mcs/cb2fea9.gif
